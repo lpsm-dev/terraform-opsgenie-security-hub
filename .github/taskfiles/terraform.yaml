@@ -16,7 +16,7 @@ tasks:
   sec:
     desc: Run TFSec tool
     cmds:
-      - tfsec {{.ROOT_DIR}} --force-all-dirs --exclude-path=*terraform*
+      - tfsec "{{.ROOT_DIR}}/src"
 
   infracost:
     desc: Run Infracost tool
