@@ -79,3 +79,12 @@ tfsec.test.xml
 .terraform.lock.hcl
 
 .infracost
+
+
+# Saved plans, JSON variable files and exported state can contain credentials.
+*.tfvars.json
+*.tfplan
+*.tfplan.*
+tfplan
+tfplan.*
+*.tfstate.json

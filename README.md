@@ -1,3 +1,24 @@
+# AWS Security Hub and Opsgenie
+
+Route AWS Security Hub findings to Opsgenie using Terraform.
+
+## Trace a finding
+
+Start with [event rules](src/aws_cloudwatch_rules.tf), follow the [SNS subscriptions](src/aws_sns.tf), then review the [IAM trust policy](src/aws_iam.tf) and [Opsgenie integration](src/opsgenie_integration.tf).
+
+The example defaults to `production`. Inspect [the variables](src/_variables.tf) before any deployment. Integration keys appear in webhook URLs and role conditions. Restrict access to plans, state, logs and cloud configuration. Configure a protected backend before working with real data. The local checks do not apply infrastructure.
+
+## Local development
+
+Install Terraform or OpenTofu, and yamllint, [Task](https://taskfile.dev/), [Lefthook](https://lefthook.dev/), [Gitleaks](https://github.com/gitleaks/gitleaks) and [actionlint](https://github.com/rhysd/actionlint).
+
+```sh
+task hooks
+task check
+```
+
+Check formatting, workflow YAML and ignore rules for local plans and variable files. Provider validation is separate. See the [contribution guide](CONTRIBUTING.md) for details.
+
 <!-- BEGIN_TF_DOCS -->
 <a name="readme-top"></a>
 
