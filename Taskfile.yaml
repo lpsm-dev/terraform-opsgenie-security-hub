@@ -12,7 +12,6 @@ vars:
 
 includes:
   g: .github/taskfiles/github.yaml
-  precommit: .github/taskfiles/pre-commit.yaml
   tf: .github/taskfiles/terraform.yaml
 
 tasks:
