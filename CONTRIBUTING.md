@@ -15,6 +15,12 @@ Use Terraform or OpenTofu, and yamllint, actionlint, Task v3, Lefthook v2 and Gi
 
 The staged scan covers only the index. Review the full diff before opening a pull request.
 
+## Review a routing change
+
+From the root, use `tofu fmt -check -recursive src` or `terraform fmt -check -recursive src`. Success leaves the files untouched. Trace the changed [rule](src/aws_cloudwatch_rules.tf) through the [topic and subscription](src/aws_sns.tf). Compare a synthetic matching event with one that differs in a single field.
+
+For example, change a new Inspector finding from `HIGH` to `LOW`. The Inspector rule should stop matching. Record only the test inputs and the expected route. A format check cannot confirm provider behavior or alert delivery.
+
 ## Pull requests
 
 1. Branch from the latest main. Keep each change focused.

@@ -8,6 +8,19 @@ Start with [event rules](src/aws_cloudwatch_rules.tf), follow the [SNS subscript
 
 The example defaults to `production`. Inspect [the variables](src/_variables.tf) before any deployment. Integration keys appear in webhook URLs and role conditions. Restrict access to plans, state, logs and cloud configuration. Configure a protected backend before working with real data. The local checks do not apply infrastructure.
 
+## Example routing decision
+
+Consider a new, high-severity Inspector finding for an ECR image. The [Inspector rule](src/aws_cloudwatch_rules.tf) also checks the product ARN, the resource ID and the image tags. Holding those other conditions constant, `develop-latest` matches the tag filter and `release-only` does not. The rule targets `aws_sns_topic.this["sh-inspector-findings"]`. The [SNS resource](src/aws_sns.tf) prefixes the key with `opsgenie-integration-`, so the topic name is `opsgenie-integration-sh-inspector-findings`.
+
+To follow the route locally, search the IaC without loading a backend or credentials.
+
+```sh
+git grep -n -e opsgenie-sh-findings-inspector -e sh-inspector-findings -- src/aws_cloudwatch_rules.tf
+git grep -n -F 'opsgenie-integration-${each.key}' -- src/aws_sns.tf
+```
+
+Follow the rule to its entry under `targets`, then use the topic key as `each.key` in the SNS name. Delivery still depends on the configured subscription and destination.
+
 ## Local development
 
 Install Terraform or OpenTofu, and yamllint, [Task](https://taskfile.dev/), [Lefthook](https://lefthook.dev/), [Gitleaks](https://github.com/gitleaks/gitleaks) and [actionlint](https://github.com/rhysd/actionlint).
