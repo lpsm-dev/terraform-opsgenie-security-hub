@@ -4,7 +4,7 @@
 
 module "eventbridge" {
   source  = "terraform-aws-modules/eventbridge/aws"
-  version = "~> 3.11"
+  version = "~> 4.4"
 
   create_bus = false
   rules = {
