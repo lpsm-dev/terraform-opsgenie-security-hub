@@ -7,20 +7,19 @@ Route AWS Security Hub findings to Opsgenie using Terraform.
 
 <!-- START_TABLE_OF_CONTENTS -->
 
-1\. [AWS Security Hub and Opsgenie](#aws-security-hub-and-opsgenie)<br>
-&nbsp;&nbsp;&nbsp;1\.1. [1. Trace a finding](#1-trace-a-finding)<br>
-&nbsp;&nbsp;&nbsp;1\.2. [2. Follow a routing decision](#2-follow-a-routing-decision)<br>
-&nbsp;&nbsp;&nbsp;1\.3. [3. Architecture and flow](#3-architecture-and-flow)<br>
-&nbsp;&nbsp;&nbsp;1\.4. [4. Finish the Opsgenie integration](#4-finish-the-opsgenie-integration)<br>
-&nbsp;&nbsp;&nbsp;1\.5. [5. Develop locally](#5-develop-locally)<br>
-&nbsp;&nbsp;&nbsp;1\.6. [6. Terraform reference](#6-terraform-reference)<br>
-&nbsp;&nbsp;&nbsp;1\.7. [Requirements](#requirements)<br>
-&nbsp;&nbsp;&nbsp;1\.8. [Providers](#providers)<br>
-&nbsp;&nbsp;&nbsp;1\.9. [Modules](#modules)<br>
-&nbsp;&nbsp;&nbsp;1\.10. [Resources](#resources)<br>
-&nbsp;&nbsp;&nbsp;1\.11. [Inputs](#inputs)<br>
-&nbsp;&nbsp;&nbsp;1\.12. [Outputs](#outputs)<br>
-&nbsp;&nbsp;&nbsp;1\.13. [7. Documents](#7-documents)<br>
+[1. Trace a finding](#1-trace-a-finding)<br>
+[2. Follow a routing decision](#2-follow-a-routing-decision)<br>
+[3. Architecture and flow](#3-architecture-and-flow)<br>
+[4. Finish the Opsgenie integration](#4-finish-the-opsgenie-integration)<br>
+[5. Develop locally](#5-develop-locally)<br>
+[6. Terraform reference](#6-terraform-reference)<br>
+[Requirements](#requirements)<br>
+[Providers](#providers)<br>
+[Modules](#modules)<br>
+[Resources](#resources)<br>
+[Inputs](#inputs)<br>
+[Outputs](#outputs)<br>
+[7. Documents](#7-documents)<br>
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
