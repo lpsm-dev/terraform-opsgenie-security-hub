@@ -5,7 +5,7 @@
 
 Route AWS Security Hub findings to Opsgenie using Terraform.
 
-[CI](https://github.com/lpsm-dev/terraform-opsgenie-security-hub/actions/workflows/_task-check.yaml)
+[![CI](https://github.com/lpsm-dev/terraform-opsgenie-security-hub/actions/workflows/_task-check.yaml/badge.svg)](https://github.com/lpsm-dev/terraform-opsgenie-security-hub/actions/workflows/_task-check.yaml)
 
 <!-- START_TABLE_OF_CONTENTS -->
 
@@ -15,12 +15,12 @@ Route AWS Security Hub findings to Opsgenie using Terraform.
 [4. Finish the Opsgenie integration](#4-finish-the-opsgenie-integration)<br>
 [5. Develop locally](#5-develop-locally)<br>
 [6. Terraform reference](#6-terraform-reference)<br>
-[Requirements](#requirements)<br>
-[Providers](#providers)<br>
-[Modules](#modules)<br>
-[Resources](#resources)<br>
-[Inputs](#inputs)<br>
-[Outputs](#outputs)<br>
+7\. [Requirements](#requirements)<br>
+8\. [Providers](#providers)<br>
+9\. [Modules](#modules)<br>
+10\. [Resources](#resources)<br>
+11\. [Inputs](#inputs)<br>
+12\. [Outputs](#outputs)<br>
 [7. Documents](#7-documents)<br>
 
 <!-- END_TABLE_OF_CONTENTS -->
