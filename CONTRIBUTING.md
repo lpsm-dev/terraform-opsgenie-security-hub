@@ -4,7 +4,7 @@ Keep the generated Terraform reference inside its existing markers. Explain IAM 
 
 ## Local checks
 
-Use Terraform or OpenTofu, and yamllint, actionlint, Task v3, Lefthook v2 and Gitleaks v8.30 or newer. Review `lefthook.yml` before installing hooks. If you already manage Git hooks, check your existing setup first. Running `task check` manually does not require hook installation.
+Use Terraform or OpenTofu, and Python 3, yamllint, actionlint, Task v3, Lefthook v2 and Gitleaks v8.30 or newer. Review `lefthook.yml` before installing hooks. If you already manage Git hooks, check your existing setup first. Running `task check` manually does not require hook installation.
 
 | Command | When to use it |
 | --- | --- |
