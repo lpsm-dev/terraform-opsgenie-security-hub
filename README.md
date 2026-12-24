@@ -5,6 +5,8 @@
 
 Route AWS Security Hub findings to Opsgenie using Terraform.
 
+[CI](https://github.com/lpsm-dev/terraform-opsgenie-security-hub/actions/workflows/_task-check.yaml)
+
 <!-- START_TABLE_OF_CONTENTS -->
 
 [1. Trace a finding](#1-trace-a-finding)<br>
@@ -20,8 +22,6 @@ Route AWS Security Hub findings to Opsgenie using Terraform.
 [Inputs](#inputs)<br>
 [Outputs](#outputs)<br>
 [7. Documents](#7-documents)<br>
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- END_TABLE_OF_CONTENTS -->
 
