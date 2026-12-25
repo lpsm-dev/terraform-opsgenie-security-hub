@@ -99,7 +99,7 @@ Opsgenie also has [Dynamic fields](https://support.atlassian.com/opsgenie/docs/d
 
 ## 5. Develop locally
 
-Install Terraform or OpenTofu, and yamllint, [Task](https://taskfile.dev/), [Lefthook](https://lefthook.dev/), [Gitleaks](https://github.com/gitleaks/gitleaks) and [actionlint](https://github.com/rhysd/actionlint).
+Install Terraform or OpenTofu, and Python 3, yamllint, [Task](https://taskfile.dev/), [Lefthook](https://lefthook.dev/), [Gitleaks](https://github.com/gitleaks/gitleaks) and [actionlint](https://github.com/rhysd/actionlint).
 
 ```sh
 task hooks
@@ -132,8 +132,8 @@ Check formatting, workflow YAML and ignore rules for local plans and variable fi
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_cw_opsgenie_sh_custom_action"></a> [cw\_opsgenie\_sh\_custom\_action](#module\_cw\_opsgenie\_sh\_custom\_action) | terraform-aws-modules/cloudwatch/aws//modules/log-group | ~> 5.6 |
-| <a name="module_eventbridge"></a> [eventbridge](#module\_eventbridge) | terraform-aws-modules/eventbridge/aws | ~> 3.11 |
+| <a name="module_cw_opsgenie_sh_custom_action"></a> [cw\_opsgenie\_sh\_custom\_action](#module\_cw\_opsgenie\_sh\_custom\_action) | terraform-aws-modules/cloudwatch/aws//modules/log-group | ~> 6.0 |
+| <a name="module_eventbridge"></a> [eventbridge](#module\_eventbridge) | terraform-aws-modules/eventbridge/aws | ~> 4.4 |
 
 ## Resources
 
