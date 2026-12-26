@@ -10,7 +10,7 @@ jobs:
   check:
     permissions:
       contents: read
-    uses: lpsm-dev/lpsm-dev/.github/workflows/task-check.yaml@3ffabfd11364cf930e6eff564f4686464dd12954
+    uses: lpsm-dev/lpsm-dev/.github/workflows/task-check.yaml@838a904489a5c3bb73bdb6cb73b06e23d3b6f60b
     with:
       profile: terraform
       validate-commits: true
